@@ -250,7 +250,7 @@ Le choix du Butterworth s'explique par sa réponse régulière dans la bande pas
 Un ordre 4 est donc suffisant pour obtenir le filtrage souhaité, tout en conservant une faible complexité.
 
 <img width="1416" height="707" alt="réponce_freq_1" src="https://github.com/user-attachments/assets/1d92f212-248f-45f6-bd0c-bc1eb0fdaa5a" />
-Figure 2.4 — Raiponce fréquentielle 1er filtrage.
+Figure 2.4 — Réponce fréquentielle 1er filtrage.
 
 <img width="1392" height="675" alt="filtrage_1" src="https://github.com/user-attachments/assets/8b4f68f3-f0ab-4538-b452-246a1cb781cc" />
 *Figure 2.5 — Comparaison des spectres du signal original et du signal après le premier filtrage passe-bas.*
@@ -276,7 +276,7 @@ L'ordre 10 permet d'obtenir une atténuation ciblée, tout en restant nettement 
 Le retard de groupe varie davantage autour de la bande de coupure. Cette variation peut entraîner une modification de la forme temporelle du signal, notamment pour les composantes fréquentielles situées à proximité de la bande atténuée.
 
 <img width="1437" height="707" alt="réponce_freq_2" src="https://github.com/user-attachments/assets/d071a7f7-3765-4de2-9416-84f7c63905c9" />
-Figure 2.6 — Raiponce fréquentielle 2nd filtrage.
+Figure 2.6 — Réponce fréquentielle 2nd filtrage.
 
 <img width="1421" height="681" alt="filtrage_2" src="https://github.com/user-attachments/assets/6bbd2f6f-8872-40a5-8ab0-7afd3f544003" />
 Figure 2.7 — Comparaison des réponses fréquentielles des fenêtres pour un filtre coupe-bande d'ordre 2 000.
